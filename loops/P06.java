@@ -17,7 +17,7 @@ Sample Output:
 
 import java.util.Scanner;
 
-public class P6 {
+public class P06 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int a = scan.nextInt();

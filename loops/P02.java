@@ -1,31 +1,30 @@
+
 /*
 ==========================================
-Question 3
+Question 2
 
-Print Even Numbers from 1 to N
+Print N to 1
 
 Problem:
-Given an integer N, print all even numbers from 1 to N.
+Given an integer N, print numbers from N to 1.
 
 Sample Input:
-10
+5
 
 Sample Output:
-2 4 6 8 10
+5 4 3 2 1
 ==========================================
 */
+import java.util.*;
 
-import java.util.Scanner;
-
-public class P3 {
+public class P02 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int a = scan.nextInt();
-        for (int i = 1; i <= a; i++) {
-            if (i % 2 == 0) {
-                System.out.println(i);
-            }
+        for (int i = a; i >= 1; i--) {
+            System.out.println(i);
         }
         scan.close();
+
     }
 }

@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class P1 {
+public class P01 {
     public static void main(String[] args) {
         Scanner out=new Scanner(System.in);
         System.out.print("Enter the number: ");

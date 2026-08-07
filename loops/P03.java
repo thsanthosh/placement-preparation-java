@@ -1,31 +1,31 @@
-
 /*
 ==========================================
-Question 5
+Question 3
 
-Print Sum from 1 to N
+Print Even Numbers from 1 to N
 
 Problem:
-Given an integer N, print the sum of numbers from 1 to N.
+Given an integer N, print all even numbers from 1 to N.
 
 Sample Input:
-5
+10
 
 Sample Output:
-15
+2 4 6 8 10
 ==========================================
 */
-import java.util.*;
 
-public class P5 {
+import java.util.Scanner;
+
+public class P03 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int a = scan.nextInt();
-        scan.close();
-        int sum = 0;
         for (int i = 1; i <= a; i++) {
-            sum += i;
+            if (i % 2 == 0) {
+                System.out.println(i);
+            }
         }
-        System.out.println(sum);
+        scan.close();
     }
 }

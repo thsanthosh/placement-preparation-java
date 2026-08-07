@@ -1,30 +1,30 @@
 
 /*
 ==========================================
-Question 2
+Question 8
 
-Print N to 1
+Print Multiplication Table
 
 Problem:
-Given an integer N, print numbers from N to 1.
+Given an integer N, print the multiplication table of N from 1 to 10.
 
 Sample Input:
-5
+3
 
 Sample Output:
-5 4 3 2 1
+3 6 9 12 15 18 21 24 27 30
 ==========================================
 */
 import java.util.*;
 
-public class P2 {
+public class P08 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int a = scan.nextInt();
-        for (int i = a; i >= 1; i--) {
-            System.out.println(i);
+         scan.close();
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(a * i);
         }
-        scan.close();
-
     }
+
 }

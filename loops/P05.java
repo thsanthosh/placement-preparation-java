@@ -1,30 +1,31 @@
 
 /*
 ==========================================
-Question 8
+Question 5
 
-Print Multiplication Table
+Print Sum from 1 to N
 
 Problem:
-Given an integer N, print the multiplication table of N from 1 to 10.
+Given an integer N, print the sum of numbers from 1 to N.
 
 Sample Input:
-3
+5
 
 Sample Output:
-3 6 9 12 15 18 21 24 27 30
+15
 ==========================================
 */
 import java.util.*;
 
-public class P8 {
+public class P05 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int a = scan.nextInt();
-         scan.close();
-        for (int i = 1; i <= 10; i++) {
-            System.out.println(a * i);
+        scan.close();
+        int sum = 0;
+        for (int i = 1; i <= a; i++) {
+            sum += i;
         }
+        System.out.println(sum);
     }
-
 }
