@@ -29,7 +29,7 @@ public class P17 {
             System.out.println("Perfect Number");
         }
         else{
-            System.out.println("not a perfect Number");
+            System.out.println("not a perfect number");
         }
     }
 
