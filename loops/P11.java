@@ -19,6 +19,7 @@ public class P11 {
     public static void main(String[] args) {
         Scanner scan=new Scanner(System.in);
         int num=scan.nextInt();
+        scan.close();
         int temp=num;
         int reverse=0;
         while(num>0){

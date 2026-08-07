@@ -19,6 +19,7 @@ public class P14 {
     public static void main(String[] args) {
         Scanner scan=new Scanner(System.in);
         int num=scan.nextInt();
+        scan.close();
         int num1=num;
         int temp=num;
         int result=0;

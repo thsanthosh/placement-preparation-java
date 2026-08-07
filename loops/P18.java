@@ -19,6 +19,7 @@ public class P18 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int num=scan.nextInt();
+        scan.close();
         int temp=num;
         int factorial=1;
         int sum=0;

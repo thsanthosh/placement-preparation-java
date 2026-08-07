@@ -19,6 +19,7 @@ public class P13 {
     public static void main(String[] args) {
         Scanner scan=new Scanner(System.in);
         int num=scan.nextInt();
+        scan.close();
         int product=1;
         while(num>0){
             int div=num/10;

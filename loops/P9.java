@@ -1,3 +1,4 @@
+
 /*
 ==========================================
 Question 9
@@ -15,20 +16,22 @@ Sample Output:
 ==========================================
 */
 import java.util.*;
+
 public class P9 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
-        int num= scan.nextInt();
-        int count=0;
-        while (num>0) {
-            int div=num/10;
-          
+        int num = scan.nextInt();
+        scan.close();
+        int count = 0;
+        while (num > 0) {
+            int div = num / 10;
+
             count++;
-            num=div;
-            
+            num = div;
+
         }
         System.out.println(count);
-        
+
     }
-    
+
 }

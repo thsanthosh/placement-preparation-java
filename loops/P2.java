@@ -1,3 +1,4 @@
+
 /*
 ==========================================
 Question 2
@@ -15,14 +16,15 @@ Sample Output:
 ==========================================
 */
 import java.util.*;
-public class P2{
+
+public class P2 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int a = scan.nextInt();
-        for(int i=a;i>=1;i--){
+        for (int i = a; i >= 1; i--) {
             System.out.println(i);
         }
+        scan.close();
 
-        
     }
 }

@@ -7,6 +7,6 @@ public class P1 {
         for ( int i=1 ;i<= a;i++){
             System.out.println(i);
         } 
-        
+       out.close(); 
     }
 }
