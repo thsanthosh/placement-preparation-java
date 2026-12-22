@@ -1,3 +1,4 @@
+
 /*
 ==================================================
 Problem 1 – Array Search
@@ -48,8 +49,33 @@ https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/
 
 ==================================================
 */
-public class P01{
-    public static void main(String[]args){
+import java.util.Scanner;
 
+public class P01 {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        int n = scan.nextInt();
+        if (n < 1) {
+            System.out.println(-1);
+            scan.close();
+            return;
+        }
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = scan.nextInt();
+        }
+        int t = scan.nextInt();
+        boolean flag = false;
+        for (int i = 0; i < n; i++) {
+            if (arr[i] == t) {
+                System.out.println(i);
+                flag = true;
+                break;
+            }
+        }
+        if (!flag) {
+            System.out.println(-1);
+        }
+        scan.close();
     }
 }
