@@ -1,0 +1,83 @@
+/*
+========================================
+Program 19 – Spiral Traversal
+
+Problem Statement:
+Print all elements of the matrix in
+spiral order.
+
+Sample Input:
+R = 3, C = 3
+
+1 2 3
+4 5 6
+7 8 9
+
+Sample Output:
+1 2 3 6 9 8 7 4 5
+
+========================================
+*/
+
+import java.util.Scanner;
+
+public class P19 {
+    public static void main(String[] args) {
+
+        Scanner scan = new Scanner(System.in);
+
+        System.out.print("Enter rows: ");
+        int r = scan.nextInt();
+
+        System.out.print("Enter columns: ");
+        int c = scan.nextInt();
+
+        int[][] a = new int[r][c];
+
+        System.out.println("Enter matrix elements:");
+
+        for (int i = 0; i < r; i++) {
+            for (int j = 0; j < c; j++) {
+                a[i][j] = scan.nextInt();
+            }
+        }
+
+        int top = 0;
+        int bottom = r - 1;
+        int left = 0;
+        int right = c - 1;
+
+        while (top <= bottom && left <= right) {
+
+            // 1. Left to Right
+            for (int j = left; j <= right; j++) {
+                System.out.print(a[top][j] + " ");
+            }
+            top++;
+
+            // 2. Top to Bottom
+            for (int i = top; i <= bottom; i++) {
+                System.out.print(a[i][right] + " ");
+            }
+            right--;
+
+            // 3. Right to Left
+            if (top <= bottom) {
+                for (int j = right; j >= left; j--) {
+                    System.out.print(a[bottom][j] + " ");
+                }
+                bottom--;
+            }
+
+            // 4. Bottom to Top
+            if (left <= right) {
+                for (int i = bottom; i >= top; i--) {
+                    System.out.print(a[i][left] + " ");
+                }
+                left++;
+            }
+        }
+
+        scan.close();
+    }
+}

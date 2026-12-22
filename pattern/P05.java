@@ -1,8 +1,6 @@
 /*
-5. Full Pyramid
-
-Problem:
-Given an integer N, print the following full pyramid pattern.
+==========================================
+Question 5 – Full Pyramid
 
 Sample Input:
 5
@@ -13,30 +11,26 @@ Sample Output:
     * * * * *
   * * * * * * *
 * * * * * * * * *
+==========================================
 */
 
 import java.util.Scanner;
 
-public class P05 {
+class P05 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         int n = scan.nextInt();
-        int count = 1;
-        int space;
+        int gap = n - 1;
         for (int i = 1; i <= n; i++) {
-            space = n - i;
-            for (int k = 1; k <= space; k++) {
+            for (int j = 1; j <= gap; j++) {
                 System.out.print(" ");
             }
-            if (i >= 2) {
-                count += 2;
+            for (int k = 1; k <= 2 * i - 1; k++) {
+                System.out.print("* ");
             }
-            for (int j = 1; j <= count; j++) {
-                System.out.print("*");
-            }
+            gap--;
             System.out.println();
         }
         scan.close();
     }
-
 }

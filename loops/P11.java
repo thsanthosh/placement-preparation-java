@@ -1,40 +1,34 @@
+
 /*
 ==========================================
-Question 11
-
-Palindrome Number
+Question 11 – Sum of Digits
 
 Problem:
-Given an integer N, check whether the given number is a Palindrome or not.
+Given an integer N, find the sum of its digits.
 
 Sample Input:
-121
+12345
 
 Sample Output:
-Palindrome
+15
 ==========================================
 */
-import java.util.*;
-public class P11 {
+
+import java.util.Scanner;
+
+class P11 {
     public static void main(String[] args) {
         Scanner scan=new Scanner(System.in);
-        int num=scan.nextInt();
+        int temp=scan.nextInt();
+        temp=Math.abs(temp);
         scan.close();
-        int temp=num;
-        int reverse=0;
-        while(num>0){
-            int div=num/10;
-            int rem=num%10;
-            reverse=(reverse*10)+rem;
-            num=div;
-            
+        int sum=0;
+        while(temp!=0){
+            int num=temp%10;
+            sum=sum+num;
+            temp=temp/10;
         }
-        if(temp==reverse){
-            System.out.println("palindrome");
-        }
-        else{
-            System.out.println("Not Palindrome");
-        }
+        System.out.println(sum);
+
     }
-    
 }

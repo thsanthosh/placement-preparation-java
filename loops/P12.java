@@ -1,34 +1,37 @@
+
 /*
 ==========================================
-Question 12
-
-Sum of Digits
+Question 12 – Product of Digits
 
 Problem:
-Given an integer N, print the sum of all digits in the given number.
+Given an integer N, find the product of its digits.
 
 Sample Input:
-12345
+1234
 
 Sample Output:
-15
+24
 ==========================================
 */
-import java.util.*;
-public class P12 {
+
+import java.util.Scanner;
+
+class P12 {
     public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int num=scan.nextInt();
+        Scanner scan = new Scanner(System.in);
+        int temp = scan.nextInt();
+        temp = Math.abs(temp);
         scan.close();
-        int sum=0;
-        while(num>0){
-            int div=num/10;
-            int rem=num%10;
-            sum=rem+sum;
-            num=div;
-            
+        int mut = 1;
+        if (temp == 0) {
+            mut = 0;
         }
-        System.out.println(sum);
+        while (temp != 0) {
+            int num = temp % 10;
+            mut = mut * num;
+            temp = temp / 10;
+        }
+        System.out.println(mut);
+
     }
-    
 }

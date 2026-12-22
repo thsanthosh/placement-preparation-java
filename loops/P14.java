@@ -1,11 +1,10 @@
 /*
 ==========================================
-Question 14
-
-Armstrong Number
+Question 14 – Armstrong Number
 
 Problem:
-Given an integer N, check whether it is an Armstrong number or not.
+Given an integer N, check whether it is an Armstrong
+number or not.
 
 Sample Input:
 153
@@ -14,34 +13,32 @@ Sample Output:
 Yes
 ==========================================
 */
-import java.util.*;
-public class P14 {
-    public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int num=scan.nextInt();
-        scan.close();
-        int num1=num;
-        int temp=num;
-        int result=0;
-        int count=0;
-        while(num1>0){
-            int div1=num1/10;
-            count++;
-            num1=div1;
-        }
-        while(num>0){
-            int div=num/10;
-            int rem=num%10;
-           result += (int)Math.pow(rem, count);
-            num=div;
-        }
-        if(temp==result){
-            System.out.println("Armstrong Number");
-        }
-        else{
-                        System.out.println("Not Armstrong Number");
 
+import java.util.Scanner;
+
+class P14 {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        int num = scan.nextInt();
+        scan.close();
+        int temp1 = num;
+        int temp2 = num;
+        int count = 0;
+        int result = 0;
+        while (temp1 > 0) {
+            count++;
+            temp1 = temp1 / 10;
         }
+        while (temp2 > 0) {
+            int mod = temp2 % 10;
+            result = result + (int) Math.pow(mod, count);
+            temp2 = temp2 / 10;
+        }
+        if (result == num) {
+            System.out.println("Armstrong Number");
+        } else {
+            System.out.println("Not Armstrong Number");
+        }
+
     }
-    
 }

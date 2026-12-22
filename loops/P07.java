@@ -1,31 +1,28 @@
 /*
 ==========================================
-Question 7
-
-Print Sum of Odd Numbers from 1 to N
+Question 7 – Factorial
 
 Problem:
-Given an integer N, print the sum of all odd numbers from 1 to N.
+Given an integer N, find the factorial of N.
 
 Sample Input:
-10
+5
 
 Sample Output:
-25
+120
 ==========================================
 */
-import java.util.*;
-public class P07 {
+import java.util.Scanner;
+class P07{
     public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int a =scan.nextInt();
-        int sum=0;
-        for(int i=1;i<=a;i++){
-            if(i%2!=0){
-                sum+=i;
-            }
-        }
-        System.out.println(sum);
+        Scanner scan = new Scanner(System.in);
+        int n= scan.nextInt();
         scan.close();
+        int fact=1;
+        for(int i=1;i<=n;i++){
+            fact*=i;
+        }
+        System.out.println(fact);
+
     }
 }

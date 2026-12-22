@@ -1,37 +1,33 @@
 
 /*
 ==========================================
-Question 9
-
-Count Digits
+Question 9 – Reverse a Number
 
 Problem:
-Given an integer N, count the number of digits in N.
+Given an integer N, reverse the number.
 
 Sample Input:
 12345
 
 Sample Output:
-5
+54321
 ==========================================
 */
-import java.util.*;
 
-public class P09 {
+import java.util.Scanner;
+
+class P09 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
-        int num = scan.nextInt();
+        int temp = scan.nextInt();
         scan.close();
-        int count = 0;
-        while (num > 0) {
-            int div = num / 10;
-
-            count++;
-            num = div;
-
+        int rev = 0;
+        while (temp != 0) {
+            int num = temp % 10;
+            rev = num + rev * 10;
+            temp = temp / 10;
         }
-        System.out.println(count);
+        System.out.println(rev);
 
     }
-
 }

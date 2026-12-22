@@ -1,38 +1,44 @@
-
 /*
 ==========================================
-Question 15
-
-Prime Number
+Question 15 – Strong Number
 
 Problem:
-Given an integer N, check whether the given number is Prime or Not Prime.
+Given an integer N, check whether it is a strong
+number or not.
 
 Sample Input:
-7
+145
 
 Sample Output:
-Prime
+Yes
 ==========================================
-
 */
-import java.util.*;
-public class P15 {
+
+import java.util.Scanner;
+
+class P15 {
     public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int num=scan.nextInt();
+        Scanner scan = new Scanner(System.in);
+        int num = scan.nextInt();
         scan.close();
-        int count=0;
-        for(int i=1;i<=num;i++){
-            if(num%i==0){
-                count++;
+        int temp = num;
+        int fact = 1;
+        int sum = 0;
+        while (num > 0) {
+            int mod = num % 10;
+            for (int i = 1; i <= mod; i++) {
+                fact = i * fact;
             }
+
+            sum = sum + fact;
+            fact = 1;
+            num = num / 10;
         }
-        if(count==2){
-            System.out.println("prime");
+        if (sum == temp) {
+            System.out.println("Yes");
+        } else {
+            System.out.println("No");
         }
-        else{
-             System.out.println("Not prime");
-        }
-    }   
+
+    }
 }

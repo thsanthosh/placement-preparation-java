@@ -1,38 +1,37 @@
 /*
 ==========================================
-Question 17
-
-Perfect Number
+Question 17 – Prime Numbers in Range
 
 Problem:
-Given an integer N, check whether the given number is a Perfect Number or not.
+Given two integers L and R, print all prime
+numbers in the range L to R.
 
 Sample Input:
-6
+10 20
 
 Sample Output:
-Perfect Number
+11 13 17 19
 ==========================================
 */
+
 import java.util.Scanner;
-public class P17 {
+
+class P17 {
     public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int n= scan.nextInt();
+        Scanner scan = new Scanner(System.in);
+        int first = scan.nextInt();
+        int second = scan.nextInt();
         scan.close();
-        int sum=0;
-        for(int i=1;i<n;i++){
-            if(n%i==0){
-                sum=sum+i;
+        for (int i = first; i <= second; i++) {
+            int count = 0;
+            for (int j = 1; j <= i; j++) {
+                if (i % j == 0) {
+                    count++;
+                }
+            }
+            if (count == 2) {
+                System.out.print(i + " ");
             }
         }
-        if(sum==n){
-            System.out.println("Perfect Number");
-        }
-        else{
-            System.out.println("not a perfect number");
-        }
     }
-
-    
 }

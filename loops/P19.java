@@ -1,36 +1,39 @@
 /*
 ==========================================
-Question 19
-
-Print Fibonacci Series
+Question 19 – Automorphic Number
 
 Problem:
-Given an integer N, print the first N terms of the Fibonacci Series.
+Given an integer N, check whether it is an
+automorphic number or not.
 
 Sample Input:
-7
+25
 
 Sample Output:
-0 1 1 2 3 5 8
+Yes
 ==========================================
 */
-import java.util.Scanner;
-public class P19 {
-    public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int first=0;
-        int second=1;
-        int range=scan.nextInt();
-        scan.close();
-        System.out.print(first+" ");
-        System.out.print(second+" ");
 
-        for(int i=3;i<=range;i++){
-            int next=first+second;
-            first=second;
-            second=next;
-            System.out.print(next+" ");
-        }
+import java.util.Scanner;
+
+class P19 {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        int num = scan.nextInt();
         scan.close();
-    }  
+        int temp = num;
+        int temp2 = num;
+        int count = 0;
+        while (temp2 > 0) {
+            count++;
+            temp2 = temp2 / 10;
+        }
+        int square = (int) Math.pow(temp, 2);
+        int result = square % (int) Math.pow(10, count);
+        if (result == num) {
+            System.out.println("Yes");
+        } else {
+            System.out.println("No");
+        }
+    }
 }

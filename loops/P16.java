@@ -1,29 +1,36 @@
 /*
 ==========================================
-Question 16
-
-Print All Factors of a Number
+Question 16 – Prime Number
 
 Problem:
-Given an integer N, print all the factors of the given number.
+Given an integer N, check whether it is a prime
+number or not.
 
 Sample Input:
-12
+17
 
 Sample Output:
-1 2 3 4 6 12
+Yes
 ==========================================
 */
-import java.util.*;
-public class P16 {
+
+import java.util.Scanner;
+
+class P16 {
     public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int num=scan.nextInt();
+        Scanner scan = new Scanner(System.in);
+        int num = scan.nextInt();
         scan.close();
-        for(int i=1;i<=num;i++){
-            if(num%i==0){
-                System.out.print(i+" ");
+        int count = 0;
+        for (int i = 1; i <= num; i++) {
+            if (num % i == 0) {
+                count++;
             }
         }
-    }   
+        if (count == 2) {
+            System.out.println("Prime Number");
+        } else {
+            System.out.println("Not a Prime Number");
+        }
+    }
 }

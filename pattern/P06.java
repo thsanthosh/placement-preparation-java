@@ -1,8 +1,6 @@
 /*
-6. Inverted Pyramid
-
-Problem:
-Given an integer N, print the following inverted pyramid pattern.
+==========================================
+Question 6 – Inverted Pyramid
 
 Sample Input:
 5
@@ -13,28 +11,29 @@ Sample Output:
     * * * * *
       * * *
         *
+==========================================
 */
+
 import java.util.Scanner;
 
-public class P06 {
+class P06 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
+
         int n = scan.nextInt();
-        int count = n+(n-1);
-        int space;
-        for (int i = n; i >= 1; i--) {
-            space = n - i;
-            for (int k = 1; k <= space; k++) {
+        int gap = 0;
+        int last = n + (n - 1);
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= gap; j++) {
                 System.out.print(" ");
             }
-            if (i < n) {
-                count -= 2;
-            }
-            for (int j = 1; j <= count; j++) {
+            for (int k = 1; k <= last - (2 * gap); k++) {
                 System.out.print("*");
             }
+            gap++;
             System.out.println();
         }
+
         scan.close();
     }
 }

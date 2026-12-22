@@ -1,35 +1,38 @@
+
 /*
 ==========================================
-Question 13
-
-Product of Digits
+Question 13 – Palindrome Number
 
 Problem:
-Given an integer N, print the product of all digits in the given number.
+Given an integer N, check whether it is a palindrome number or not.
 
 Sample Input:
-1234
+121
 
 Sample Output:
-24
+Yes
 ==========================================
 */
-import java.util.*;
-public class P13 {
+
+import java.util.Scanner;
+
+class P13 {
     public static void main(String[] args) {
-        Scanner scan=new Scanner(System.in);
-        int num=scan.nextInt();
+        Scanner scan = new Scanner(System.in);
+        int num = scan.nextInt();
+        int temp=num;
         scan.close();
-        int product=1;
-        while(num>0){
-            int div=num/10;
-            int rem=num%10;
-            product*=rem;
-            num=div;
-
-
+        int rev = 0;
+        while (num > 0) {
+            int div = num % 10;
+            rev = div + rev * 10;
+            num = num / 10;
         }
-        System.out.println(product);
+        if (temp >= 0 && rev == temp) {
+            System.out.println("Yes");
+        } else {
+            System.out.println("No");
+        }
+
     }
-    
 }
