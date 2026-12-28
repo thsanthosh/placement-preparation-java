@@ -47,5 +47,6 @@ class P10 {
         if (flag == false) {
             System.out.println(-1);
         }
+        scan.close();
     }
 }

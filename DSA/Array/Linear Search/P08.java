@@ -45,5 +45,6 @@ public class P08{
                 } 
             }
         }
+        sc.close();
     }
 }

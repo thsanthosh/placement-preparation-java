@@ -63,5 +63,6 @@ class P09 {
             System.out.print(count + " ");
         }
         System.out.println();
+        scan.close();
     }
 }
